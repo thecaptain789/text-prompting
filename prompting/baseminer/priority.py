@@ -78,7 +78,7 @@ def priority(self, func: Callable, synapse: Prompting) -> float:
         priority = default_priority(self, synapse)
 
     except Exception as e:
-        # An error occured in the subclass priority function.
+        # An error occurred in the subclass priority function.
         bt.logging.error(f"Error in priority function: {e}")
 
     finally:

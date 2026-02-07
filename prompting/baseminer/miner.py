@@ -254,7 +254,7 @@ class Miner(ABC):
         """
         Define how miners should prioritize requests.
 
-        Miners may recieve messages from multiple entities at once. This function
+        Miners may receive messages from multiple entities at once. This function
         determines which request should be processed first. Higher values indicate
         that the request should be processed first. Lower values indicate that the
         request should be processed later.
